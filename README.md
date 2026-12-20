@@ -6,8 +6,8 @@ none of the entries say what they are. portfind shows every active COM
 port with the device name Windows already knows, so you can pick the
 right one without opening device manager.
 
-No dependencies. Single file. **Windows only** (it reads the registry
-and asks WMI for the device names).
+No dependencies. **Windows only** (it reads the registry and asks WMI
+for the device names).
 
 ## usage
 
@@ -22,13 +22,12 @@ example:
 
       PORT    DEVICE
       ----    ----------------------------------------
-      COM1    İletişim Bağlantı Noktası
-      COM5    Bluetooth bağlantısı üzerinden Standart Seri
-      COM6    Bluetooth bağlantısı üzerinden Standart Seri
+      COM1    Communication Port (Legacy)
+      COM3    USB-SERIAL CH340
+      COM4    Silicon Labs CP210x USB to UART Bridge
 
-    > python portfind.py bluetooth
-    COM5  Bluetooth bağlantısı üzerinden Standart Seri
-    COM6  Bluetooth bağlantısı üzerinden Standart Seri
+    > python portfind.py ch340
+    COM3  USB-SERIAL CH340
 
 USB serial adapters usually show up with names like
 "USB-SERIAL CH340 (COM4)", "Silicon Labs CP210x (COM3)" or
